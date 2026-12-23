@@ -3,7 +3,7 @@ tags: [basics, tool, network-analysis]
 ---
 
 
-> [!info] See also: [[Network Analysis]]
+> [!info] See also: [[Techniques/Networking/Network Analysis]]
 
 
 

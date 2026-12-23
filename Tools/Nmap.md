@@ -3,7 +3,7 @@ tags: [basics, tool, recon, scanning]
 ---
 
 
-> [!info] See also: [[Network Analysis]]
+> [!info] See also: [[Techniques/Networking/Network Analysis]]
 
  
 ## Scan Types 
